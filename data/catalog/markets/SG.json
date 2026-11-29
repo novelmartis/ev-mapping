@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-28T20:26:32Z",
+  "generatedAt": "2026-11-29T08:19:13Z",
   "market": "SG",
   "source": "fueleconomy.gov + AFDC + Cardekho + EU seed + ASEAN seed + JP/KR seed + ROW seed + manual presets",
   "sources": [
+    "fueleconomy.gov",
     "afdc.energy.gov",
-    "asean-native-seed",
     "cardekho.com",
     "eu-native-seed",
-    "fueleconomy.gov",
+    "asean-native-seed",
     "jpkr-native-seed",
-    "manual-presets",
-    "row-native-seed"
+    "row-native-seed",
+    "manual-presets"
   ],
   "count": 290,
   "stats": {
@@ -7569,6 +7569,38 @@
       "source": "asean-native-seed"
     },
     {
+      "id": "bmw-ix1",
+      "label": "BMW iX1",
+      "batteryKwh": 66.4,
+      "efficiency": 12.5,
+      "reserve": 10,
+      "markets": [
+        "IN",
+        "ZA",
+        "MA",
+        "EG",
+        "LK",
+        "SG",
+        "CN",
+        "TH",
+        "MY",
+        "ID",
+        "VN",
+        "PH"
+      ],
+      "priceUsd": 58819,
+      "priceSource": "cardekho.com",
+      "marketPrices": {
+        "IN": {
+          "amount": 5470000,
+          "currency": "INR",
+          "source": "cardekho.com",
+          "updatedAt": "2026-11-29"
+        }
+      },
+      "source": "cardekho.com"
+    },
+    {
       "id": "byd-atto-3-asean",
       "label": "BYD Atto 3 (ASEAN)",
       "batteryKwh": 60.5,
@@ -7629,7 +7661,7 @@
           "amount": 4190000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7661,7 +7693,7 @@
           "amount": 1803000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7738,7 +7770,7 @@
           "amount": 6598000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7770,7 +7802,7 @@
           "amount": 1350000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7802,7 +7834,7 @@
           "amount": 790000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7834,7 +7866,7 @@
           "amount": 8250000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7866,39 +7898,7 @@
           "amount": 2025000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
-        }
-      },
-      "source": "cardekho.com"
-    },
-    {
-      "id": "mg-m9",
-      "label": "MG M9",
-      "batteryKwh": 90.0,
-      "efficiency": 16.4,
-      "reserve": 10,
-      "markets": [
-        "IN",
-        "ZA",
-        "MA",
-        "EG",
-        "LK",
-        "SG",
-        "CN",
-        "TH",
-        "MY",
-        "ID",
-        "VN",
-        "PH"
-      ],
-      "priceUsd": 85970,
-      "priceSource": "cardekho.com",
-      "marketPrices": {
-        "IN": {
-          "amount": 7995000,
-          "currency": "INR",
-          "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7930,7 +7930,7 @@
           "amount": 1485000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"
@@ -7962,7 +7962,7 @@
           "amount": 1799000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-11-28"
+          "updatedAt": "2026-11-29"
         }
       },
       "source": "cardekho.com"

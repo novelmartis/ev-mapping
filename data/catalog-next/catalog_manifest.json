@@ -1,6 +1,6 @@
 {
-  "catalogVersion": "2026-12-20T05:24:16Z",
-  "generatedAt": "2026-12-20T05:24:16Z",
+  "catalogVersion": "2026-12-20T17:25:35Z",
+  "generatedAt": "2026-12-20T17:25:35Z",
   "source": "fueleconomy.gov + AFDC + Cardekho + EU seed + ASEAN seed + JP/KR seed + ROW seed + manual presets",
   "sources": [
     "afdc.energy.gov",
@@ -54,147 +54,147 @@
     "AU": {
       "count": 336,
       "file": "./data/catalog-next/markets/AU.json",
-      "sha256": "9600a6e71585f35f495034894c89e34410a55443fabe6359c69913d55dd96820",
+      "sha256": "7eea9593b7bfb05ebba05159d382c26509fd6de2ed8b00d9b7cda279a1e1488c",
       "priceCoverage": 0.0119
     },
     "CA": {
       "count": 555,
       "file": "./data/catalog-next/markets/CA.json",
-      "sha256": "925832417f45ef82bfe0e3c550fe7b4f6bd8021d5f2303f147bc285d8f824662",
+      "sha256": "976c5beed07ae31db73300f2c99dbc1337e2730cde9bd396a73b32cc9a2ba501",
       "priceCoverage": 0.0054
     },
     "CN": {
       "count": 292,
       "file": "./data/catalog-next/markets/CN.json",
-      "sha256": "b5d0f82b657f40c0e9ead36a2c9306f33e4ead671c91f3a54204fc128286272e",
+      "sha256": "6f687001c17663495779b51abdc7dd1fb1623effda447434556b5acc2320a6a6",
       "priceCoverage": 0.0377
     },
     "DE": {
       "count": 361,
       "file": "./data/catalog-next/markets/DE.json",
-      "sha256": "af627b90b1ea178873492c54dc0b56e6dfecca0939a07aca09f6d8d59a6820bb",
+      "sha256": "b3cee34786bdf0885aa7ddebe955297914d701b1ca0278eb85b13454e2a67033",
       "priceCoverage": 0.0277
     },
     "EG": {
       "count": 321,
       "file": "./data/catalog-next/markets/EG.json",
-      "sha256": "749958299199effd5dfda6edc035554d1b20eda3a4394b30196d614364a3969f",
+      "sha256": "30682de558e28c3684d42a26b5b33229ca01889354aca6d080f193b99fcd58a8",
       "priceCoverage": 0.0436
     },
     "ID": {
       "count": 300,
       "file": "./data/catalog-next/markets/ID.json",
-      "sha256": "af1a3a283259e3bb9eb67668225a22901039e5905d9a1b697ca2d0faf8e62e82",
+      "sha256": "61d692e61ae997e9fea173beb02bbdb4a061da03e1900bc498a36fb4352e2140",
       "priceCoverage": 0.0633
     },
     "IN": {
       "count": 27,
       "file": "./data/catalog-next/markets/IN.json",
-      "sha256": "c72c3abc01e9f38f227d4f27ea4df674a9a7578609edab4f499912c6e07c3142",
+      "sha256": "5c0490c6c3fa9878e20addf3afd25c432a19e46f25cd6039d54cfb7e52855ad0",
       "priceCoverage": 1.0
     },
     "JP": {
       "count": 318,
       "file": "./data/catalog-next/markets/JP.json",
-      "sha256": "d5f3f22f1549ac364c6f0dc96576c4ef8729008c486157850dac5b032e129bf7",
+      "sha256": "c51aa411d520f13a6e0cda580f87245b4d290f200dadecaa2c991d5cb644149a",
       "priceCoverage": 0.0252
     },
     "KR": {
       "count": 269,
       "file": "./data/catalog-next/markets/KR.json",
-      "sha256": "3c283d73edb648734bae6ef06251d77b308f92bcdb04488fa845efbf08a13dd5",
+      "sha256": "216e42d8a8772cc7cc034edfb77db68a583cdcdef88f9d840ab61c8ae8f308bd",
       "priceCoverage": 0.0223
     },
     "LK": {
       "count": 19,
       "file": "./data/catalog-next/markets/LK.json",
-      "sha256": "0004420cdcc65be372f827fcd3090c8259d86860e59bfdfaadc6c451cc25468d",
+      "sha256": "24243447c42f127bc19f29a71eb8d000a9851c118073446c47cedf2c6219ed89",
       "priceCoverage": 1.0
     },
     "MA": {
       "count": 321,
       "file": "./data/catalog-next/markets/MA.json",
-      "sha256": "0cd7d4ab3ed79d0fa4065d1a1f7c13907099e5fd061b20a730227a8f411d8de6",
+      "sha256": "6f47dd52679b77994e0491209f953c7cc2eac4f5807d7598f55698b79027881d",
       "priceCoverage": 0.0436
     },
     "MY": {
       "count": 305,
       "file": "./data/catalog-next/markets/MY.json",
-      "sha256": "458bbb5dc963679706763b8a1505a1273912a6114f0ceea2030d68cb00078ecd",
+      "sha256": "86f93dac32fbfe6f28de070e45505c7c25942180d89b9d5fe686babcffe7c134",
       "priceCoverage": 0.0787
     },
     "NZ": {
       "count": 335,
       "file": "./data/catalog-next/markets/NZ.json",
-      "sha256": "b6d0f01c9a18903c2285c84e9b6383810eeb92c7ea1752acb50ad063eabf6758",
+      "sha256": "06a61bfba2e5de529c842c57970ae34d438c87be485828328ca5ca4f7659a487",
       "priceCoverage": 0.009
     },
     "PH": {
       "count": 295,
       "file": "./data/catalog-next/markets/PH.json",
-      "sha256": "8c20105565796f143f080f037376e9b2e4cae471042073a56487556a50d71cb6",
+      "sha256": "0c536bd12a6a6bfdf948f6b1ed2a502e6d84210fee7ce6befd1662a79c51e5ec",
       "priceCoverage": 0.0475
     },
     "SG": {
       "count": 292,
       "file": "./data/catalog-next/markets/SG.json",
-      "sha256": "60bfe3687e3fafacae179d5a1078afbe1b6ac40cf421b9278da9a4087ab3a3f9",
+      "sha256": "df994f878072ee7a6167ec533c660fad27d46b239051bb5fadbf029f9a03f36f",
       "priceCoverage": 0.0753
     },
     "TH": {
       "count": 304,
       "file": "./data/catalog-next/markets/TH.json",
-      "sha256": "57e5ccf996a00370ac85261d302e12571921c54c6c7733d4ef5c946b4f586612",
+      "sha256": "7f031cbe2902555731dd0d8bb92419c750244909873c36836654fd54f8703e8c",
       "priceCoverage": 0.0757
     },
     "TR": {
       "count": 312,
       "file": "./data/catalog-next/markets/TR.json",
-      "sha256": "13edc616dc818d23471399b729644598093165f4569c9e87a4136d776d9dba40",
+      "sha256": "2ebde3a890bcf454af92fc51d1638b927fe5c49b056859db468beee31cfd26c4",
       "priceCoverage": 0.016
     },
     "US": {
       "count": 661,
       "file": "./data/catalog-next/markets/US.json",
-      "sha256": "d19d073a67944e15964b382a3811e317add1adeb19293d265b2996f5fb95c503",
+      "sha256": "7aaa2b1dc32f0b322e26889cdd67e126970676d11a67b654077c88a4909c412f",
       "priceCoverage": 0.0
     },
     "VN": {
       "count": 299,
       "file": "./data/catalog-next/markets/VN.json",
-      "sha256": "03f8c5c26a56cec71bdc93b5d5d235a92e9efc57d7363a05be2103ae4d9d0c6d",
+      "sha256": "0fa692bc16e974ed33451ad91a205ddb20484ef26104bddd2b56f5d2edbb5caf",
       "priceCoverage": 0.0602
     },
     "ZA": {
       "count": 322,
       "file": "./data/catalog-next/markets/ZA.json",
-      "sha256": "1906c8f59158f4c66b1188bac5f75cf859439db71d7f4f7035a4875b277fee45",
+      "sha256": "1feabd42f02a1c14471aef5dcdead0fbae7652c3f2f5f4eea9b52dccfbc5623d",
       "priceCoverage": 0.0466
     }
   },
   "checksums": {
-    "combined": "2747bbe9a307e0ece70c8e45d7e98f9c6b42104dbf3ab8e23f771a1550e774ab",
+    "combined": "4004dd1642c96c47f909269ac511a800b33c24e5cacd91021fff02ff0f16638c",
     "markets": {
-      "AU": "9600a6e71585f35f495034894c89e34410a55443fabe6359c69913d55dd96820",
-      "CA": "925832417f45ef82bfe0e3c550fe7b4f6bd8021d5f2303f147bc285d8f824662",
-      "CN": "b5d0f82b657f40c0e9ead36a2c9306f33e4ead671c91f3a54204fc128286272e",
-      "DE": "af627b90b1ea178873492c54dc0b56e6dfecca0939a07aca09f6d8d59a6820bb",
-      "EG": "749958299199effd5dfda6edc035554d1b20eda3a4394b30196d614364a3969f",
-      "ID": "af1a3a283259e3bb9eb67668225a22901039e5905d9a1b697ca2d0faf8e62e82",
-      "IN": "c72c3abc01e9f38f227d4f27ea4df674a9a7578609edab4f499912c6e07c3142",
-      "JP": "d5f3f22f1549ac364c6f0dc96576c4ef8729008c486157850dac5b032e129bf7",
-      "KR": "3c283d73edb648734bae6ef06251d77b308f92bcdb04488fa845efbf08a13dd5",
-      "LK": "0004420cdcc65be372f827fcd3090c8259d86860e59bfdfaadc6c451cc25468d",
-      "MA": "0cd7d4ab3ed79d0fa4065d1a1f7c13907099e5fd061b20a730227a8f411d8de6",
-      "MY": "458bbb5dc963679706763b8a1505a1273912a6114f0ceea2030d68cb00078ecd",
-      "NZ": "b6d0f01c9a18903c2285c84e9b6383810eeb92c7ea1752acb50ad063eabf6758",
-      "PH": "8c20105565796f143f080f037376e9b2e4cae471042073a56487556a50d71cb6",
-      "SG": "60bfe3687e3fafacae179d5a1078afbe1b6ac40cf421b9278da9a4087ab3a3f9",
-      "TH": "57e5ccf996a00370ac85261d302e12571921c54c6c7733d4ef5c946b4f586612",
-      "TR": "13edc616dc818d23471399b729644598093165f4569c9e87a4136d776d9dba40",
-      "US": "d19d073a67944e15964b382a3811e317add1adeb19293d265b2996f5fb95c503",
-      "VN": "03f8c5c26a56cec71bdc93b5d5d235a92e9efc57d7363a05be2103ae4d9d0c6d",
-      "ZA": "1906c8f59158f4c66b1188bac5f75cf859439db71d7f4f7035a4875b277fee45"
+      "AU": "7eea9593b7bfb05ebba05159d382c26509fd6de2ed8b00d9b7cda279a1e1488c",
+      "CA": "976c5beed07ae31db73300f2c99dbc1337e2730cde9bd396a73b32cc9a2ba501",
+      "CN": "6f687001c17663495779b51abdc7dd1fb1623effda447434556b5acc2320a6a6",
+      "DE": "b3cee34786bdf0885aa7ddebe955297914d701b1ca0278eb85b13454e2a67033",
+      "EG": "30682de558e28c3684d42a26b5b33229ca01889354aca6d080f193b99fcd58a8",
+      "ID": "61d692e61ae997e9fea173beb02bbdb4a061da03e1900bc498a36fb4352e2140",
+      "IN": "5c0490c6c3fa9878e20addf3afd25c432a19e46f25cd6039d54cfb7e52855ad0",
+      "JP": "c51aa411d520f13a6e0cda580f87245b4d290f200dadecaa2c991d5cb644149a",
+      "KR": "216e42d8a8772cc7cc034edfb77db68a583cdcdef88f9d840ab61c8ae8f308bd",
+      "LK": "24243447c42f127bc19f29a71eb8d000a9851c118073446c47cedf2c6219ed89",
+      "MA": "6f47dd52679b77994e0491209f953c7cc2eac4f5807d7598f55698b79027881d",
+      "MY": "86f93dac32fbfe6f28de070e45505c7c25942180d89b9d5fe686babcffe7c134",
+      "NZ": "06a61bfba2e5de529c842c57970ae34d438c87be485828328ca5ca4f7659a487",
+      "PH": "0c536bd12a6a6bfdf948f6b1ed2a502e6d84210fee7ce6befd1662a79c51e5ec",
+      "SG": "df994f878072ee7a6167ec533c660fad27d46b239051bb5fadbf029f9a03f36f",
+      "TH": "7f031cbe2902555731dd0d8bb92419c750244909873c36836654fd54f8703e8c",
+      "TR": "2ebde3a890bcf454af92fc51d1638b927fe5c49b056859db468beee31cfd26c4",
+      "US": "7aaa2b1dc32f0b322e26889cdd67e126970676d11a67b654077c88a4909c412f",
+      "VN": "0fa692bc16e974ed33451ad91a205ddb20484ef26104bddd2b56f5d2edbb5caf",
+      "ZA": "1feabd42f02a1c14471aef5dcdead0fbae7652c3f2f5f4eea9b52dccfbc5623d"
     }
   },
   "qaSummary": {

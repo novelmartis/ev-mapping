@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-31T20:00:54Z",
+  "generatedAt": "2027-01-01T07:40:03Z",
   "market": "EG",
   "source": "fueleconomy.gov + AFDC + Cardekho + EU seed + ASEAN seed + JP/KR seed + ROW seed + manual presets",
   "sources": [
+    "fueleconomy.gov",
     "afdc.energy.gov",
-    "asean-native-seed",
     "cardekho.com",
     "eu-native-seed",
-    "fueleconomy.gov",
+    "asean-native-seed",
     "jpkr-native-seed",
-    "manual-presets",
-    "row-native-seed"
+    "row-native-seed",
+    "manual-presets"
   ],
-  "count": 321,
+  "count": 319,
   "stats": {
-    "total": 321,
-    "priced": 14,
-    "priceCoverage": 0.0436,
+    "total": 319,
+    "priced": 12,
+    "priceCoverage": 0.0376,
     "markets": {
       "AU": 307,
       "CA": 307,
-      "CN": 292,
+      "CN": 291,
       "DE": 292,
-      "EG": 321,
-      "ID": 292,
-      "IN": 12,
+      "EG": 319,
+      "ID": 291,
+      "IN": 10,
       "JP": 281,
       "KR": 250,
-      "LK": 11,
-      "MA": 319,
-      "MY": 292,
+      "LK": 10,
+      "MA": 317,
+      "MY": 291,
       "NZ": 307,
-      "PH": 292,
-      "SG": 282,
-      "TH": 292,
+      "PH": 291,
+      "SG": 280,
+      "TH": 291,
       "TR": 307,
       "US": 307,
-      "VN": 292,
-      "ZA": 319
+      "VN": 291,
+      "ZA": 317
     },
     "marketCount": 20
   },
@@ -8348,38 +8348,6 @@
       "source": "fueleconomy.gov"
     },
     {
-      "id": "bmw-ix1",
-      "label": "BMW iX1",
-      "batteryKwh": 66.4,
-      "efficiency": 12.5,
-      "reserve": 10,
-      "markets": [
-        "IN",
-        "ZA",
-        "MA",
-        "EG",
-        "LK",
-        "SG",
-        "CN",
-        "TH",
-        "MY",
-        "ID",
-        "VN",
-        "PH"
-      ],
-      "priceUsd": 62261,
-      "priceSource": "cardekho.com",
-      "marketPrices": {
-        "IN": {
-          "amount": 5759000,
-          "currency": "INR",
-          "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
-        }
-      },
-      "source": "cardekho.com"
-    },
-    {
       "id": "bmw-ix3-eg",
       "label": "BMW iX3 (Egypt)",
       "batteryKwh": 80.0,
@@ -8390,38 +8358,6 @@
       ],
       "priceUsd": 69400,
       "source": "row-native-seed"
-    },
-    {
-      "id": "byd-seal",
-      "label": "BYD Seal",
-      "batteryKwh": 82.6,
-      "efficiency": 12.7,
-      "reserve": 10,
-      "markets": [
-        "IN",
-        "ZA",
-        "MA",
-        "EG",
-        "LK",
-        "SG",
-        "CN",
-        "TH",
-        "MY",
-        "ID",
-        "VN",
-        "PH"
-      ],
-      "priceUsd": 47082,
-      "priceSource": "cardekho.com",
-      "marketPrices": {
-        "IN": {
-          "amount": 4355000,
-          "currency": "INR",
-          "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
-        }
-      },
-      "source": "cardekho.com"
     },
     {
       "id": "byd-sealion-7",
@@ -8443,14 +8379,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 47763,
+      "priceUsd": 47237,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 4418000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8475,14 +8411,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 20552,
+      "priceUsd": 20325,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1901000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8507,14 +8443,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 75039,
+      "priceUsd": 74213,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 6941000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8539,14 +8475,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 15427,
+      "priceUsd": 15375,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
-          "amount": 1427000,
+          "amount": 1438000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8571,14 +8507,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 8952,
+      "priceUsd": 8853,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 828000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8603,14 +8539,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 93742,
+      "priceUsd": 92710,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 8671000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8635,14 +8571,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 90856,
+      "priceUsd": 89856,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 8404000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8667,14 +8603,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 16952,
+      "priceUsd": 16765,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1568000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -8699,39 +8635,46 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 20508,
+      "priceUsd": 20283,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1897000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
     },
     {
-      "id": "mini-cooper-se",
-      "label": "Mini Cooper SE",
-      "batteryKwh": 54.2,
-      "efficiency": 13.5,
+      "id": "tesla-model-y",
+      "label": "Tesla Model Y",
+      "batteryKwh": 60.0,
+      "efficiency": 12.0,
       "reserve": 10,
       "markets": [
         "IN",
         "ZA",
         "MA",
         "EG",
-        "SG"
+        "LK",
+        "SG",
+        "CN",
+        "TH",
+        "MY",
+        "ID",
+        "VN",
+        "PH"
       ],
-      "priceUsd": 61104,
+      "priceUsd": 57063,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
-          "amount": 5652000,
+          "amount": 5337000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"

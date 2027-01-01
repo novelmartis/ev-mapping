@@ -1,103 +1,39 @@
 {
-  "generatedAt": "2026-12-31T20:00:54Z",
+  "generatedAt": "2027-01-01T20:30:42Z",
   "market": "LK",
   "source": "fueleconomy.gov + AFDC + Cardekho + EU seed + ASEAN seed + JP/KR seed + ROW seed + manual presets",
   "sources": [
+    "fueleconomy.gov",
     "afdc.energy.gov",
-    "asean-native-seed",
     "cardekho.com",
     "eu-native-seed",
-    "fueleconomy.gov",
+    "asean-native-seed",
     "jpkr-native-seed",
-    "manual-presets",
-    "row-native-seed"
+    "row-native-seed",
+    "manual-presets"
   ],
-  "count": 19,
+  "count": 18,
   "stats": {
-    "total": 19,
-    "priced": 19,
+    "total": 18,
+    "priced": 18,
     "priceCoverage": 1.0,
     "markets": {
-      "CN": 11,
-      "EG": 11,
-      "ID": 11,
-      "IN": 19,
-      "LK": 19,
-      "MA": 11,
-      "MY": 11,
-      "PH": 11,
-      "SG": 11,
-      "TH": 11,
-      "VN": 11,
-      "ZA": 11
+      "CN": 10,
+      "EG": 10,
+      "ID": 10,
+      "IN": 18,
+      "LK": 18,
+      "MA": 10,
+      "MY": 10,
+      "PH": 10,
+      "SG": 10,
+      "TH": 10,
+      "VN": 10,
+      "ZA": 10
     },
     "marketCount": 12
   },
   "presets": [
-    {
-      "id": "bmw-ix1",
-      "label": "BMW iX1",
-      "batteryKwh": 66.4,
-      "efficiency": 12.5,
-      "reserve": 10,
-      "markets": [
-        "IN",
-        "ZA",
-        "MA",
-        "EG",
-        "LK",
-        "SG",
-        "CN",
-        "TH",
-        "MY",
-        "ID",
-        "VN",
-        "PH"
-      ],
-      "priceUsd": 62261,
-      "priceSource": "cardekho.com",
-      "marketPrices": {
-        "IN": {
-          "amount": 5759000,
-          "currency": "INR",
-          "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
-        }
-      },
-      "source": "cardekho.com"
-    },
-    {
-      "id": "byd-seal",
-      "label": "BYD Seal",
-      "batteryKwh": 82.6,
-      "efficiency": 12.7,
-      "reserve": 10,
-      "markets": [
-        "IN",
-        "ZA",
-        "MA",
-        "EG",
-        "LK",
-        "SG",
-        "CN",
-        "TH",
-        "MY",
-        "ID",
-        "VN",
-        "PH"
-      ],
-      "priceUsd": 47082,
-      "priceSource": "cardekho.com",
-      "marketPrices": {
-        "IN": {
-          "amount": 4355000,
-          "currency": "INR",
-          "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
-        }
-      },
-      "source": "cardekho.com"
-    },
     {
       "id": "byd-sealion-7",
       "label": "BYD Sealion 7",
@@ -118,14 +54,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 47763,
+      "priceUsd": 47237,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 4418000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -150,14 +86,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 20552,
+      "priceUsd": 20325,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1901000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -182,14 +118,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 75039,
+      "priceUsd": 74213,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 6941000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -214,14 +150,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 15427,
+      "priceUsd": 15375,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
-          "amount": 1427000,
+          "amount": 1438000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -246,14 +182,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 8952,
+      "priceUsd": 8853,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 828000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -278,14 +214,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 93742,
+      "priceUsd": 92710,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 8671000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -310,14 +246,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 90856,
+      "priceUsd": 89856,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 8404000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -342,14 +278,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 16952,
+      "priceUsd": 16765,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1568000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -374,14 +310,14 @@
         "VN",
         "PH"
       ],
-      "priceUsd": 20508,
+      "priceUsd": 20283,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1897000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -438,14 +374,14 @@
         "IN",
         "LK"
       ],
-      "priceUsd": 19719,
+      "priceUsd": 19502,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1824000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -460,14 +396,14 @@
         "IN",
         "LK"
       ],
-      "priceUsd": 24919,
+      "priceUsd": 24645,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 2305000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -482,14 +418,14 @@
         "IN",
         "LK"
       ],
-      "priceUsd": 14292,
+      "priceUsd": 14135,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1322000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -504,14 +440,14 @@
         "IN",
         "LK"
       ],
-      "priceUsd": 11243,
+      "priceUsd": 11120,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 1040000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
@@ -526,14 +462,46 @@
         "IN",
         "LK"
       ],
-      "priceUsd": 7935,
+      "priceUsd": 7848,
       "priceSource": "cardekho.com",
       "marketPrices": {
         "IN": {
           "amount": 734000,
           "currency": "INR",
           "source": "cardekho.com",
-          "updatedAt": "2026-12-10"
+          "updatedAt": "2027-01-01"
+        }
+      },
+      "source": "cardekho.com"
+    },
+    {
+      "id": "tesla-model-y",
+      "label": "Tesla Model Y",
+      "batteryKwh": 60.0,
+      "efficiency": 12.0,
+      "reserve": 10,
+      "markets": [
+        "IN",
+        "ZA",
+        "MA",
+        "EG",
+        "LK",
+        "SG",
+        "CN",
+        "TH",
+        "MY",
+        "ID",
+        "VN",
+        "PH"
+      ],
+      "priceUsd": 57063,
+      "priceSource": "cardekho.com",
+      "marketPrices": {
+        "IN": {
+          "amount": 5337000,
+          "currency": "INR",
+          "source": "cardekho.com",
+          "updatedAt": "2027-01-01"
         }
       },
       "source": "cardekho.com"
